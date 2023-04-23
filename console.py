@@ -1,5 +1,7 @@
 #!/usr/bin/python3
 """ Console Module """
+import utils.http_session
+import utils.session
 import cmd
 import sys
 import re
@@ -16,6 +18,7 @@ from models.amenity import Amenity
 from models.review import Review
 
 
+import utils.transport
 class HBNBCommand(cmd.Cmd):
     """ Contains the functionality for the HBNB console"""
 
